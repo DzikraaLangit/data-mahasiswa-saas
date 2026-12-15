@@ -1,0 +1,11 @@
+{
+    "name": "praktikum/data-mahasiswa",
+    "description": "Aplikasi CRUD Data Mahasiswa dengan PHP, MySQL, dan konfigurasi lingkungan",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
